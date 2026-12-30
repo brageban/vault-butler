@@ -1,0 +1,643 @@
+{
+  "enableFeatures": {
+    "graph": {
+      "auto-enabled": true,
+      "tags": false,
+      "properties": false,
+      "property-key": false,
+      "links": false,
+      "linksSameColorAsNode": false,
+      "folders": false,
+      "imagesFromProperty": false,
+      "imagesFromEmbeds": false,
+      "imagesForAttachments": false,
+      "focus": false,
+      "shapes": false,
+      "elements-stats": false,
+      "names": false,
+      "icons": true,
+      "arrows": false,
+      "layers": false
+    },
+    "localgraph": {
+      "auto-enabled": true,
+      "tags": false,
+      "properties": false,
+      "property-key": false,
+      "links": false,
+      "linksSameColorAsNode": false,
+      "folders": false,
+      "imagesFromProperty": false,
+      "imagesFromEmbeds": false,
+      "imagesForAttachments": false,
+      "focus": false,
+      "shapes": false,
+      "elements-stats": false,
+      "names": false,
+      "icons": true,
+      "arrows": false,
+      "layers": false
+    }
+  },
+  "interactiveSettings": {
+    "tag": {
+      "colormap": "hsv",
+      "colors": [],
+      "unselected": [],
+      "excludeRegex": {
+        "regex": "",
+        "flags": ""
+      },
+      "noneType": "none",
+      "showOnGraph": true,
+      "enableByDefault": true
+    },
+    "link": {
+      "colormap": "rainbow",
+      "colors": [],
+      "unselected": [],
+      "excludeRegex": {
+        "regex": "",
+        "flags": ""
+      },
+      "noneType": "none",
+      "showOnGraph": true,
+      "enableByDefault": true
+    },
+    "folder": {
+      "colormap": "winter",
+      "colors": [],
+      "unselected": [],
+      "excludeRegex": {
+        "regex": "",
+        "flags": ""
+      },
+      "noneType": "/",
+      "showOnGraph": true,
+      "enableByDefault": false
+    }
+  },
+  "additionalProperties": {},
+  "backupGraphOptions": {
+    "collapse-filter": true,
+    "search": "",
+    "showTags": false,
+    "showAttachments": false,
+    "hideUnresolved": false,
+    "showOrphans": true,
+    "collapse-color-groups": true,
+    "colorGroups": [
+      {
+        "query": "path:\"05-Todos/Done\" OR path:\"05-Todos/Dropped\"",
+        "color": {
+          "a": 1,
+          "rgb": 5000268
+        }
+      },
+      {
+        "query": "path:\"05-Todos\" -path:\"05-Todos/Done\" -path:\"05-Todos/Dropped\" [priority:urgent]",
+        "color": {
+          "a": 1,
+          "rgb": 12000284
+        }
+      },
+      {
+        "query": "path:\"05-Todos\" -path:\"05-Todos/Done\" -path:\"05-Todos/Dropped\" [priority:high]",
+        "color": {
+          "a": 1,
+          "rgb": 15022389
+        }
+      },
+      {
+        "query": "path:\"05-Todos\" -path:\"05-Todos/Done\" -path:\"05-Todos/Dropped\" [priority:normal]",
+        "color": {
+          "a": 1,
+          "rgb": 15898954
+        }
+      },
+      {
+        "query": "path:\"05-Todos\" -path:\"05-Todos/Done\" -path:\"05-Todos/Dropped\" [priority:low]",
+        "color": {
+          "a": 1,
+          "rgb": 15911244
+        }
+      },
+      {
+        "query": "path:\"01-Quests/Complete\" file:\"Main Quest\"",
+        "color": {
+          "a": 1,
+          "rgb": 3046706
+        }
+      },
+      {
+        "query": "path:\"01-Quests/Complete\" file:\"Side Quest\"",
+        "color": {
+          "a": 1,
+          "rgb": 10868391
+        }
+      },
+      {
+        "query": "path:\"01-Quests/Dropped\" OR path:\"01-Quests/Failed\"",
+        "color": {
+          "a": 1,
+          "rgb": 10395294
+        }
+      },
+      {
+        "query": "path:\"01-Quests\" file:\"Main Quest\"",
+        "color": {
+          "a": 1,
+          "rgb": 1402304
+        }
+      },
+      {
+        "query": "path:\"01-Quests\" file:\"Side Quest\"",
+        "color": {
+          "a": 1,
+          "rgb": 9489145
+        }
+      },
+      {
+        "query": "path:\"00-Log\"",
+        "color": {
+          "a": 1,
+          "rgb": 3355443
+        }
+      },
+      {
+        "query": "[updated:2026-10-27] OR (path:\"02-Meetings\" [date:2026-10-27]) OR (path:\"00-Log\" file:\"2026-10-27-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 16777215
+        }
+      },
+      {
+        "query": "[updated:2026-10-26] OR (path:\"02-Meetings\" [date:2026-10-26]) OR (path:\"00-Log\" file:\"2026-10-26-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 15987699
+        }
+      },
+      {
+        "query": "[updated:2026-10-25] OR (path:\"02-Meetings\" [date:2026-10-25]) OR (path:\"00-Log\" file:\"2026-10-25-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 15198183
+        }
+      },
+      {
+        "query": "[updated:2026-10-24] OR (path:\"02-Meetings\" [date:2026-10-24]) OR (path:\"00-Log\" file:\"2026-10-24-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 14474460
+        }
+      },
+      {
+        "query": "[updated:2026-10-23] OR (path:\"02-Meetings\" [date:2026-10-23]) OR (path:\"00-Log\" file:\"2026-10-23-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 13750737
+        }
+      },
+      {
+        "query": "[updated:2026-10-22] OR (path:\"02-Meetings\" [date:2026-10-22]) OR (path:\"00-Log\" file:\"2026-10-22-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 13027014
+        }
+      },
+      {
+        "query": "[updated:2026-10-21] OR (path:\"02-Meetings\" [date:2026-10-21]) OR (path:\"00-Log\" file:\"2026-10-21-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 12369084
+        }
+      },
+      {
+        "query": "[updated:2026-10-20] OR (path:\"02-Meetings\" [date:2026-10-20]) OR (path:\"00-Log\" file:\"2026-10-20-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 11776947
+        }
+      },
+      {
+        "query": "[updated:2026-10-19] OR (path:\"02-Meetings\" [date:2026-10-19]) OR (path:\"00-Log\" file:\"2026-10-19-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 11119017
+        }
+      },
+      {
+        "query": "[updated:2026-10-18] OR (path:\"02-Meetings\" [date:2026-10-18]) OR (path:\"00-Log\" file:\"2026-10-18-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 10592673
+        }
+      },
+      {
+        "query": "[updated:2026-10-17] OR (path:\"02-Meetings\" [date:2026-10-17]) OR (path:\"00-Log\" file:\"2026-10-17-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 10000536
+        }
+      },
+      {
+        "query": "[updated:2026-10-16] OR (path:\"02-Meetings\" [date:2026-10-16]) OR (path:\"00-Log\" file:\"2026-10-16-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 9474192
+        }
+      },
+      {
+        "query": "[updated:2026-10-15] OR (path:\"02-Meetings\" [date:2026-10-15]) OR (path:\"00-Log\" file:\"2026-10-15-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 9013641
+        }
+      },
+      {
+        "query": "[updated:2026-10-14] OR (path:\"02-Meetings\" [date:2026-10-14]) OR (path:\"00-Log\" file:\"2026-10-14-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 8487297
+        }
+      },
+      {
+        "query": "[updated:2026-10-13] OR (path:\"02-Meetings\" [date:2026-10-13]) OR (path:\"00-Log\" file:\"2026-10-13-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 8092539
+        }
+      },
+      {
+        "query": "[updated:2026-10-12] OR (path:\"02-Meetings\" [date:2026-10-12]) OR (path:\"00-Log\" file:\"2026-10-12-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 7631988
+        }
+      },
+      {
+        "query": "[updated:2026-10-11] OR (path:\"02-Meetings\" [date:2026-10-11]) OR (path:\"00-Log\" file:\"2026-10-11-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 7237230
+        }
+      },
+      {
+        "query": "[updated:2026-10-10] OR (path:\"02-Meetings\" [date:2026-10-10]) OR (path:\"00-Log\" file:\"2026-10-10-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 6908265
+        }
+      },
+      {
+        "query": "[updated:2026-10-09] OR (path:\"02-Meetings\" [date:2026-10-09]) OR (path:\"00-Log\" file:\"2026-10-09-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 6579300
+        }
+      },
+      {
+        "query": "[updated:2026-10-08] OR (path:\"02-Meetings\" [date:2026-10-08]) OR (path:\"00-Log\" file:\"2026-10-08-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 6250335
+        }
+      },
+      {
+        "query": "[updated:2026-10-07] OR (path:\"02-Meetings\" [date:2026-10-07]) OR (path:\"00-Log\" file:\"2026-10-07-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 5987163
+        }
+      },
+      {
+        "query": "[updated:2026-10-06] OR (path:\"02-Meetings\" [date:2026-10-06]) OR (path:\"00-Log\" file:\"2026-10-06-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 5723991
+        }
+      },
+      {
+        "query": "[updated:2026-10-05] OR (path:\"02-Meetings\" [date:2026-10-05]) OR (path:\"00-Log\" file:\"2026-10-05-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 5460819
+        }
+      },
+      {
+        "query": "[updated:2026-10-04] OR (path:\"02-Meetings\" [date:2026-10-04]) OR (path:\"00-Log\" file:\"2026-10-04-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 5263440
+        }
+      },
+      {
+        "query": "[updated:2026-10-03] OR (path:\"02-Meetings\" [date:2026-10-03]) OR (path:\"00-Log\" file:\"2026-10-03-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 5066061
+        }
+      },
+      {
+        "query": "[updated:2026-10-02] OR (path:\"02-Meetings\" [date:2026-10-02]) OR (path:\"00-Log\" file:\"2026-10-02-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 4934475
+        }
+      },
+      {
+        "query": "[updated:2026-10-01] OR (path:\"02-Meetings\" [date:2026-10-01]) OR (path:\"00-Log\" file:\"2026-10-01-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 4802889
+        }
+      },
+      {
+        "query": "[updated:2026-09-30] OR (path:\"02-Meetings\" [date:2026-09-30]) OR (path:\"00-Log\" file:\"2026-09-30-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 4737096
+        }
+      },
+      {
+        "query": "[updated:2026-09-29] OR (path:\"02-Meetings\" [date:2026-09-29]) OR (path:\"00-Log\" file:\"2026-09-29-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 4671303
+        }
+      },
+      {
+        "query": "[updated:2026-09-28] OR (path:\"02-Meetings\" [date:2026-09-28]) OR (path:\"00-Log\" file:\"2026-09-28-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 4605510
+        }
+      },
+      {
+        "query": "[updated:2026-09-27] OR (path:\"02-Meetings\" [date:2026-09-27]) OR (path:\"00-Log\" file:\"2026-09-27-log\")",
+        "color": {
+          "a": 1,
+          "rgb": 4605510
+        }
+      }
+    ],
+    "collapse-display": true,
+    "showArrow": false,
+    "textFadeMultiplier": 0,
+    "nodeSizeMultiplier": 1,
+    "lineSizeMultiplier": 1,
+    "collapse-forces": true,
+    "centerStrength": 0.518713248970312,
+    "repelStrength": 10,
+    "linkStrength": 1,
+    "linkDistance": 250,
+    "scale": 0.2726859917360038,
+    "close": true
+  },
+  "openInNewTab": false,
+  "canonicalizePropertiesWithDataview": true,
+  "states": [
+    {
+      "id": "default-vault",
+      "name": "Default state",
+      "engineOptions": {
+        "colorGroups": [],
+        "search": "",
+        "hideUnresolved": false,
+        "showAttachments": false,
+        "showOrphans": true,
+        "showTags": false,
+        "localBacklinks": true,
+        "localForelinks": true,
+        "localInterlinks": false,
+        "localJumps": 1,
+        "lineSizeMultiplier": 1,
+        "nodeSizeMultiplier": 1,
+        "showArrow": false,
+        "textFadeMultiplier": 0,
+        "centerStrength": 0.5187132489703118,
+        "linkDistance": 250,
+        "linkStrength": 1,
+        "repelStrength": 10
+      },
+      "toggleTypes": {
+        "tag": [],
+        "link": [],
+        "folder": []
+      },
+      "logicTypes": {
+        "tag": "OR",
+        "link": "OR",
+        "folder": "OR"
+      },
+      "enableLayers": false,
+      "currentLayerLevel": 0,
+      "pinNodes": {},
+      "hiddenLegendRows": [],
+      "collapsedLegendRows": []
+    }
+  ],
+  "startingStateID": "default-vault",
+  "syncDefaultState": false,
+  "saveConfigsWithState": false,
+  "customColorMaps": {},
+  "imageProperties": [
+    "image"
+  ],
+  "borderFactor": 0.06,
+  "allowExternalImages": false,
+  "allowExternalLocalImages": false,
+  "nodesSizeProperties": [
+    ""
+  ],
+  "nodesSizeFunction": "default",
+  "nodesSizeRange": {
+    "min": 0.5,
+    "max": 1.5
+  },
+  "nodesColorColormap": "YlOrRd",
+  "nodesColorFunction": "default",
+  "graphStatsDirection": "normal",
+  "linksSizeFunction": "default",
+  "linksColorColormap": "YlOrRd",
+  "linksColorFunction": "default",
+  "recomputeStatsOnGraphChange": false,
+  "zoomFactor": 2,
+  "focusScaleFactor": 1.8,
+  "highlightOpenNodes": false,
+  "highlightSearchResults": false,
+  "maxNodes": 2000,
+  "delay": 500,
+  "revertAction": false,
+  "enableCSS": false,
+  "cssSnippetFilename": "",
+  "shapeQueries": {
+    "circle": {
+      "combinationLogic": "AND",
+      "index": 0,
+      "rules": []
+    },
+    "square": {
+      "combinationLogic": "AND",
+      "index": 1,
+      "rules": []
+    },
+    "triangle": {
+      "combinationLogic": "AND",
+      "index": 2,
+      "rules": []
+    },
+    "diamond": {
+      "combinationLogic": "AND",
+      "index": 3,
+      "rules": []
+    },
+    "pentagon": {
+      "combinationLogic": "AND",
+      "index": 4,
+      "rules": []
+    },
+    "hexagon": {
+      "combinationLogic": "AND",
+      "index": 5,
+      "rules": []
+    },
+    "octagon": {
+      "combinationLogic": "AND",
+      "index": 6,
+      "rules": []
+    },
+    "decagon": {
+      "combinationLogic": "AND",
+      "index": 7,
+      "rules": []
+    },
+    "star4": {
+      "combinationLogic": "AND",
+      "index": 8,
+      "rules": []
+    },
+    "star5": {
+      "combinationLogic": "AND",
+      "index": 9,
+      "rules": []
+    },
+    "star6": {
+      "combinationLogic": "AND",
+      "index": 10,
+      "rules": []
+    },
+    "star8": {
+      "combinationLogic": "AND",
+      "index": 11,
+      "rules": []
+    },
+    "star10": {
+      "combinationLogic": "AND",
+      "index": 12,
+      "rules": []
+    }
+  },
+  "colorBasedOnDepth": false,
+  "depthColormap": "rainbow",
+  "currentNode": {
+    "useColor": false,
+    "color": "#000000",
+    "size": 100,
+    "shape": "circle"
+  },
+  "fadeOnDisable": false,
+  "borderUnresolved": "",
+  "spreadArcs": false,
+  "weightArcs": false,
+  "animateDotsOnLinks": false,
+  "animationSpeedForDots": 1,
+  "interactivesBrightness": {
+    "light": 1,
+    "dark": 1
+  },
+  "fadeInElements": false,
+  "externalLinks": "none",
+  "externalLinksProperties": [
+    "url"
+  ],
+  "externalLinkOpenMode": "note",
+  "showPinIcon": true,
+  "allowMultipleLinkTypes": false,
+  "disableSource": false,
+  "disableTarget": false,
+  "excludedSourcesFolder": [],
+  "excludedTargetsFolder": [],
+  "curvedLinks": false,
+  "curvedFactor": 1,
+  "outlineLinks": false,
+  "displayLinkTypeLabel": false,
+  "colorLinkTypeLabel": false,
+  "useBitmapsForLinkLabels": false,
+  "noLineHighlight": false,
+  "folderShowFullPath": true,
+  "invertArrows": false,
+  "flatArrows": false,
+  "opaqueArrowsButKeepFading": false,
+  "alwaysOpaqueArrows": false,
+  "arrowScale": 1,
+  "arrowFixedSize": false,
+  "arrowColorBool": false,
+  "arrowColor": "",
+  "numberOfCharacters": null,
+  "ellipsis": "…",
+  "showOnlyFileName": false,
+  "noExtension": false,
+  "usePropertiesForName": [],
+  "addBackgroundToName": false,
+  "nameVerticalOffset": 0,
+  "dynamicVerticalOffset": false,
+  "showNamesWhenNeighborHighlighted": false,
+  "iconProperties": [
+    "icon"
+  ],
+  "usePluginForIcon": false,
+  "usePluginForIconColor": true,
+  "useParentIcon": false,
+  "backgroundOpacityWithIcon": 0,
+  "useIconColorForBackgroud": true,
+  "borderWidthWithIcon": 0,
+  "layerProperties": [
+    "layer"
+  ],
+  "numberOfActiveLayers": 4,
+  "layersOrder": "ASC",
+  "displayLabelsInUI": true,
+  "nodesWithoutLayerOpacity": 0,
+  "useLayerCustomOpacity": true,
+  "layersCustomOpacity": {},
+  "layersLevels": {},
+  "defaultLevelForLayers": 0,
+  "horizontalLegend": false,
+  "useRadialMenu": false,
+  "radialMenuModifier": "Shift",
+  "pinNodeModifier": "Alt",
+  "useLeftClickToSelect": true,
+  "selectNodeModifier": "Shift",
+  "filterAbstractFiles": [],
+  "ignoreInlineLinks": false,
+  "collapseState": true,
+  "collapseLegend": true,
+  "resetAfterChanges": false,
+  "collapsedSettings": {},
+  "selectionMode": "replace",
+  "exportSVGOptions": {
+    "asImage": true,
+    "onlyVisibleArea": false,
+    "showNodeNames": true,
+    "useCurvedLinks": false,
+    "useModifiedArrows": true,
+    "useNodesShapes": false,
+    "showArcs": false,
+    "showFolders": true,
+    "useModifiedNames": true,
+    "showIcons": false
+  },
+  "multipleNodesData": {}
+}

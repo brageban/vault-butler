@@ -1,0 +1,19 @@
+filters:
+  and:
+    - file.inFolder("07-Systems")
+    - file.ext == "md"
+views:
+  - type: table
+    name: By category
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - name
+      - owner
+      - location
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC

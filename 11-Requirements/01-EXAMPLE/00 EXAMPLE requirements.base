@@ -1,0 +1,62 @@
+filters:
+  and:
+    - file.inFolder("11-Requirements/01-EXAMPLE")
+    - file.ext == "md"
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - source_id
+      - title
+      - status
+      - origin
+      - form
+      - owner
+      - section
+      - tbd
+      - compliance
+      - verification_dev
+      - verification_stage
+      - verified_by
+      - traced_from
+    sort:
+      - property: origin
+        direction: DESC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Open (TBD/TBC or to be discussed)
+    filters:
+      or:
+        - tbd == true
+        - compliance == "To be discussed"
+    order:
+      - file.name
+      - source_id
+      - title
+      - tbd
+      - compliance
+      - tec_status
+  - type: table
+    name: Not yet verified
+    filters:
+      and:
+        - verified_by.length == 0
+    order:
+      - file.name
+      - source_id
+      - title
+      - verification_dev
+      - verification_stage
+  - type: table
+    name: Oral (get in writing)
+    filters:
+      and:
+        - form == "oral"
+    order:
+      - file.name
+      - source_id
+      - title
+      - owner
+      - status

@@ -1,0 +1,58 @@
+filters:
+  and:
+    - file.ext == "md"
+    - or:
+        - file.inFolder("01-Quests")
+        - quest == "main"
+views:
+  - type: table
+    name: By story arc
+    filters:
+      and:
+        - status != "complete"
+        - status != "dropped"
+        - status != "failed"
+    groupBy:
+      property: arc
+      direction: ASC
+    order:
+      - file.name
+      - quest_id
+      - quest
+      - main_quest
+      - status
+      - customer
+      - updated
+    sort:
+      - property: quest
+        direction: ASC
+  - type: table
+    name: Active
+    filters:
+      and:
+        - status != "complete"
+        - status != "dropped"
+        - status != "failed"
+    order:
+      - file.name
+      - quest
+      - arc
+      - main_quest
+      - customer
+      - updated
+    sort:
+      - property: quest
+        direction: ASC
+  - type: table
+    name: All
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - quest
+      - arc
+      - status
+      - customer
+      - companies
+      - updated

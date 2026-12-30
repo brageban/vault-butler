@@ -1,0 +1,26 @@
+filters:
+  and:
+    - file.inFolder("11-Requirements")
+    - file.ext == "md"
+views:
+  - type: table
+    name: By project
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - source_id
+      - title
+      - status
+      - origin
+      - form
+      - owner
+      - verified_by
+    sort:
+      - property: origin
+        direction: DESC
+      - property: form
+        direction: ASC
+      - property: file.name
+        direction: ASC

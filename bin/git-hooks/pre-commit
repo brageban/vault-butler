@@ -1,0 +1,17 @@
+#!/bin/sh
+# Keep the vault lightweight:
+# - no documents (docx, xlsx, pptx, pdf, zip, ...): they live on OneDrive and get a card in 08-Sources/Internal/
+# - no file over 5 MB, pictures included
+# Bypass once on purpose with: git commit --no-verify
+limit=5242880
+fail=0
+git diff --cached --name-only --diff-filter=AM -z | while IFS= read -r -d '' f; do
+  case "$(printf '%s' "$f" | tr 'A-Z' 'a-z')" in
+    *.docx|*.doc|*.xlsx|*.xlsm|*.xls|*.pptx|*.ppt|*.pdf|*.zip|*.7z|*.rar)
+      echo "pre-commit: document '$f' belongs on OneDrive; reference it from a card in 08-Sources/Internal/"; exit 1;;
+  esac
+  size=$(git cat-file -s ":$f" 2>/dev/null || echo 0)
+  if [ "$size" -gt "$limit" ]; then
+    echo "pre-commit: '$f' is $((size/1048576)) MB (limit 5 MB); store it on OneDrive and reference it"; exit 1
+  fi
+done

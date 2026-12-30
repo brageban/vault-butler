@@ -1,0 +1,35 @@
+filters:
+  and:
+    - file.inFolder("04-Tests")
+    - file.ext == "md"
+views:
+  - type: table
+    name: Planned / inconclusive
+    filters:
+      or:
+        - status == "planned"
+        - status == "inconclusive"
+    order:
+      - file.name
+      - title
+      - status
+      - date
+      - project
+      - systems
+      - depends_on
+      - follow_up
+    columnSize:
+      note.title: 649
+  - type: table
+    name: All
+    order:
+      - file.name
+      - title
+      - status
+      - date
+      - project
+      - systems
+      - updated
+    sort:
+      - property: file.name
+        direction: DESC

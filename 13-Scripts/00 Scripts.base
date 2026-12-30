@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.inFolder("13-Scripts")
+    - file.ext == "md"
+views:
+  - type: table
+    name: Calculators
+    order:
+      - file.name
+      - title
+      - kind
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC

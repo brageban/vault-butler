@@ -1,0 +1,36 @@
+filters:
+  and:
+    - file.inFolder("03-Issues")
+    - file.ext == "md"
+views:
+  - type: table
+    name: Open
+    filters:
+      and:
+        - status != "resolved"
+        - status != "wontfix"
+    order:
+      - file.name
+      - title
+      - status
+      - severity
+      - project
+      - systems
+      - follow_up
+      - updated
+    sort:
+      - property: updated
+        direction: ASC
+  - type: table
+    name: All
+    order:
+      - file.name
+      - title
+      - status
+      - severity
+      - project
+      - systems
+      - updated
+    sort:
+      - property: file.name
+        direction: DESC

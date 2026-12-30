@@ -1,0 +1,29 @@
+filters:
+  and:
+    - file.inFolder("08-Sources")
+    - file.ext == "md"
+    - file.name != "Zotero index"
+views:
+  - type: table
+    name: Internal
+    filters:
+      and:
+        - file.inFolder("08-Sources/Internal")
+    order:
+      - file.name
+      - title
+      - revision
+      - location
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: All
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - title
+      - updated

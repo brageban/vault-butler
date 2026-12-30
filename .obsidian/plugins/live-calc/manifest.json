@@ -1,0 +1,9 @@
+{
+  "id": "live-calc",
+  "name": "Live Calc",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Renders ```calc blocks live by calling the Python calculator functions in 13-Scripts/ (dvmdl).",
+  "author": "{NAME}",
+  "isDesktopOnly": true
+}

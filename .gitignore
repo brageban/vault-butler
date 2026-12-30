@@ -1,0 +1,36 @@
+# Obsidian per-device UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Noise
+debug.log
+.DS_Store
+Thumbs.db
+
+# Secrets and keys (never commit)
+Misc/key/
+.claude/settings.local.json
+.claude/voice-on
+.claude/voice-off
+.claude/voice-test/
+
+# Documents live on OneDrive / shared drive, referenced from 08-Sources/Internal/
+*.docx
+*.doc
+*.xlsx
+*.xlsm
+*.xls
+*.pptx
+*.ppt
+*.pdf
+*.zip
+*.7z
+*.rar
+
+# All attachments (images, sketches, reports, data) live only on disk, not in Git: Git tracks text history
+99-Attachments/
+
+# Python bytecode
+__pycache__/

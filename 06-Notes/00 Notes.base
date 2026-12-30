@@ -1,0 +1,39 @@
+filters:
+  and:
+    - or:
+        - file.inFolder("06-Notes")
+        - and:
+            - file.inFolder("07-Systems")
+            - file.name.startsWith("NOTE-")
+        - file.inFolder("13-Scripts")
+    - file.ext == "md"
+views:
+  - type: table
+    name: By kind
+    groupBy:
+      property: kind
+      direction: ASC
+    order:
+      - file.name
+      - title
+      - project
+      - systems
+      - updated
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: updated
+        direction: DESC
+    columnSize:
+      note.title: 606
+  - type: table
+    name: Recently updated
+    order:
+      - file.name
+      - title
+      - kind
+      - project
+      - updated
+    sort:
+      - property: updated
+        direction: DESC

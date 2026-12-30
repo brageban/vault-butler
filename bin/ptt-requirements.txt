@@ -1,0 +1,8 @@
+# Push-to-talk (bin/ptt.py) and meeting recorder (bin/record.py), exact versions 2026-11-05/08. No models here: speech-to-text runs in the stt container.
+sounddevice==0.5.6
+numpy==2.5.4
+keyboard==0.13.5
+pyperclip==1.11.0
+soundcard==0.4.6
+cffi==2.1.1
+pycparser==3.12

@@ -1,0 +1,2 @@
+/* Overlay sits above the graph canvas and never takes mouse input. */
+.active-node-glow-overlay { position: absolute; pointer-events: none; z-index: 5; }

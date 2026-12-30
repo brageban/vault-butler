@@ -1,0 +1,9 @@
+{
+  "id": "active-node-glow",
+  "name": "Active Node Glow",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Soft glow on the active note's graph node, and ripples from it when the active note changes.",
+  "author": "{NAME}",
+  "isDesktopOnly": true
+}

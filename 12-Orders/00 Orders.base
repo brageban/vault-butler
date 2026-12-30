@@ -1,0 +1,49 @@
+filters:
+  and:
+    - file.inFolder("12-Orders")
+    - file.ext == "md"
+    - type == "order"
+views:
+  - type: table
+    name: Open
+    filters:
+      and:
+        - status != "done"
+        - status != "cancelled"
+    order:
+      - file.name
+      - title
+      - kind
+      - status
+      - vendor
+      - expected
+      - received
+      - follow_up
+      - project
+    sort:
+      - property: expected
+        direction: ASC
+  - type: table
+    name: By vendor
+    groupBy:
+      property: vendor
+      direction: ASC
+    order:
+      - file.name
+      - title
+      - status
+      - expected
+  - type: table
+    name: Closed
+    filters:
+      or:
+        - status == "done"
+        - status == "cancelled"
+    order:
+      - file.name
+      - title
+      - status
+      - updated
+    sort:
+      - property: updated
+        direction: DESC

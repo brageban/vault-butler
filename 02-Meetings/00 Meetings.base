@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.inFolder("02-Meetings")
+    - file.ext == "md"
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - date
+      - project
+      - attendees
+      - links
+    sort:
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: By project
+    groupBy:
+      property: project
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - attendees
+    sort:
+      - property: file.name
+        direction: DESC

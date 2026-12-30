@@ -1,0 +1,19 @@
+filters:
+  and:
+    - file.inFolder("09-Companies")
+    - file.ext == "md"
+views:
+  - type: table
+    name: By role
+    groupBy:
+      property: role
+      direction: ASC
+    order:
+      - file.name
+      - role
+      - country
+      - aliases
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC

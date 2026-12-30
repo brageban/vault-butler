@@ -1,0 +1,74 @@
+filters:
+  and:
+    - file.inFolder("05-Todos")
+    - file.ext == "md"
+formulas:
+  priority_rank: if(priority == "urgent", "1_urgent", if(priority == "high", "2_high", if(priority == "low", "4_low", "3_normal")))
+properties:
+  formula.priority_rank:
+    displayName: priority
+views:
+  - type: table
+    name: Live
+    filters:
+      and:
+        - status != "done"
+        - status != "dropped"
+    order:
+      - file.name
+      - title
+      - status
+      - formula.priority_rank
+      - due
+      - follow_up
+      - waiting_on
+      - project
+      - updated
+    sort:
+      - property: formula.priority_rank
+        direction: ASC
+      - property: follow_up
+        direction: ASC
+    columnSize:
+      note.title: 414
+  - type: table
+    name: Waiting on others
+    filters:
+      and:
+        - status == "waiting"
+    order:
+      - file.name
+      - title
+      - waiting_on
+      - follow_up
+      - updated
+  - type: table
+    name: By project
+    filters:
+      and:
+        - status != "done"
+        - status != "dropped"
+    groupBy:
+      property: project
+      direction: ASC
+    order:
+      - file.name
+      - title
+      - status
+      - formula.priority_rank
+      - follow_up
+  - type: table
+    name: Closed
+    filters:
+      or:
+        - status == "done"
+        - status == "dropped"
+    order:
+      - file.name
+      - title
+      - status
+      - project
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
